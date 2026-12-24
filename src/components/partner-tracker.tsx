@@ -69,6 +69,7 @@ export default function PartnerTracker({
   const [session, setSession] = useState<Session | null>(null);
   const [ready, setReady] = useState(false);
   const [authError, setAuthError] = useState("");
+  console.log("test")
 
   useEffect(() => {
     console.log("PartnerTracker mounted", { section });
